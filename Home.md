@@ -1,5 +1,5 @@
 # # Trailer light tester made from ESP8266 8-Relay board flashed with Tasmota (13-pin European style)
-
+![](https://user-images.githubusercontent.com/5324513/141003126-41ec225e-850c-4e55-94a3-f596929fc2e9.jpeg)
 
 I recently bought a tester which turned out to be kind of crappy, it worked on a 9V battery only checking whether all the circuits are conductive, then firing green LEDs. So I decided to build my own - microcontroller-controlled and on 12V - lighting up the actual lights on the trailer.
 
