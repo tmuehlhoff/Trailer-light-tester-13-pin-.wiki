@@ -27,14 +27,14 @@ tbd. (Will upload soon to thingiverse)
 ## Wiring
 The board has 8 relays, but only 7 circuits are required on a regular trailer:
 ```13-pin jack  -  signal          - PCB
-pin 1        - turn right       - relay 6```
-`pin 2        - rear fog light   - relay 7`
-`pin 3        - signal ground    - GND`
-`pin 4        - turn left        - relay 5`
-`pin 5        - rear light right - relay 4`
-`pin 6        - brake light      - relay 2`
-`pin 7        - rear light left  - relay 3`
-`pin 8        - reversing light  - relay 8`
+pin 1        - turn right       - relay 6
+pin 2        - rear fog light   - relay 7
+pin 3        - signal ground    - GND
+pin 4        - turn left        - relay 5
+pin 5        - rear light right - relay 4
+pin 6        - brake light      - relay 2
+pin 7        - rear light left  - relay 3
+pin 8        - reversing light  - relay 8```
 (relay 1 is not used, I chose to leave our relay 1 as this is one of 2 which will be "on" right after power-up of the ESP8266)
 
 additionally interconnect PCB 7-28V connector to + side of the XT60 plug and to middle connectors of all relays except for 1. Do not distribute power from relay to relay but use star-type distribution serving 2 or 3 relays using one wire, not all 7 relays using 1 wire.
