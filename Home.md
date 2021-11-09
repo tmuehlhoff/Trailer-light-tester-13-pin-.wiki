@@ -35,7 +35,7 @@ pin 5        - rear light right - relay 4
 pin 6        - brake light      - relay 2
 pin 7        - rear light left  - relay 3
 pin 8        - reversing light  - relay 8
-
+```
 
 
 (relay 1 is not used, I chose to leave our relay 1 as this is one of 2 which will be "on" right after power-up of the ESP8266)
