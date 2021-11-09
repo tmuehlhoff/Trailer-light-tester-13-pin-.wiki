@@ -51,12 +51,13 @@ I thought about programming it myself, but why the effort if it's done already. 
 http://ota.tasmota.com/tasmota/release/
 Tasmota Ref: https://templates.blakadder.com/ESP12F_Relay_X8.html
 Connect the Flash cable as follows and use the Tasmota flash tool:
-`PCB pins    - cable`
-`5V          - red`
-`TXD         - white/RXD`
-`RXD         - green/TXD`
-`GND         - black/GND`
-`GPIO0       - black/GND`
+```PCB pins    - cable
+5V          - red
+TXD         - white/RXD
+RXD         - green/TXD
+GND         - black/GND
+GPIO0       - black/GND
+```
 
 As soon as you plug in the USB to your PC(Linux) a device /dev/ttyUSB0 should appear (could be USB1 if 0 was exiting previously). For Windows refer to Flash Cable drivers that should have come with the cable, common chipsets (eg. according drivers) are CH34x, CP210x, PL2032, FT232. FT232 does not always deliver enough power for flashing.
 
