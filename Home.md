@@ -26,8 +26,8 @@ tbd. (Will upload soon to thingiverse)
 
 ## Wiring
 The board has 8 relays, but only 7 circuits are required on a regular trailer:
-`13-pin jack  -  signal          - PCB`
-`pin 1        - turn right       - relay 6`
+`13-pin jack  -  signal          - PCB
+pin 1        - turn right       - relay 6`
 `pin 2        - rear fog light   - relay 7`
 `pin 3        - signal ground    - GND`
 `pin 4        - turn left        - relay 5`
