@@ -63,19 +63,19 @@ As soon as you plug in the USB to your PC(Linux) a device /dev/ttyUSB0 should ap
 
 ## Configuration of Tasmota
 After flashing, got to console and configure Tasmota:
-Template {"NAME":"ESP12F_Relay_X8","GPIO":[229,1,1,1,230,231,0,0,226,227,225,228,224,1],"FLAG":0,"BASE":18}
-Module 0
+``Template {"NAME":"ESP12F_Relay_X8","GPIO":[229,1,1,1,230,231,0,0,226,227,225,228,224,1],"FLAG":0,"BASE":18}``
+``Module 0``
 Rename the Buttons in Tasmota according to your wiring:
-WebButton1 left
-WebButton2 right
-WebButton3 brkl
-WebButton4 L-rear
-WebButton5 R-rear
-WebButton6 fog
-WebButton7 rev
+`WebButton1 left`
+`WebButton2 right`
+`WebButton3 brkl`
+`WebButton4 L-rear`
+`WebButton5 R-rear`
+`WebButton6 fog`
+`WebButton7 rev`
 
 
-Rule1 on System#boot do RuleTimer2 2 endon
-Rule2 on Rules#Timer=2 do Backlog Power2 on; Delay 2; Power2 off; Power3 on; Delay 2; Power3 off; Power4 on; Delay 2; Power4 off; Power5 on; Delay 2; Power5 off; Power6 on; Delay 2; Power6 off; Power7 on; Delay 2; Power7 off; Power8 on; Delay 2; Power8 off; ruletimer2 2 endon
+`Rule1 on System#boot do RuleTimer2 2 endon`
+`Rule2 on Rules#Timer=2 do Backlog Power2 on; Delay 2; Power2 off; Power3 on; Delay 2; Power3 off; Power4 on; Delay 2; Power4 off; Power5 on; Delay 2; Power5 off; Power6 on; Delay 2; Power6 off; Power7 on; Delay 2; Power7 off; Power8 on; Delay 2; Power8 off; ruletimer2 2 endon`
 
 After restart of Tasmota you can already use the device manually by clicking the 8 different buttons, but make sure to not enable all relays at the same time, as there will be too much current drawn, depending on your wiring and power supply.
